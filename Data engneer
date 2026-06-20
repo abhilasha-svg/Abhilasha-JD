@@ -1,1 +1,1569 @@
+1 
+Job Responsibilities
+
+Build, deploy, and maintain business processes using Python. 
+Collaborate with Research Analysts to understand their data needs and translate their requirements into data/information solutions. 
+Utilize Python for data handling and manipulation to prepare and transform data into a usable format for Research Analysts, deriving meaningful insights from complex datasets to support data-driven decision making by Research Analysts. 
+Develop scripts and tools to automate repetitive tasks, improve efficiency, and streamline workflows. 
+Research and analyze datasets using a variety of analytical techniques in Python. 
+Create, productionize, and store enhanced and original datasets; improve data analysis and discovery tools; model the data with a focus on ease of storage, retrieval, and usability. 
+Automate publication and analytics workflows for Research Analysts. 
+Monitor and troubleshoot process performance and reliability issues in a timely manner. 
+Identify opportunities for process improvement and develop policies for data access and governance. 
+Ensure data quality and integrity through effective validation and testing processes. 
+
+Required Qualifications, Capabilities, And Skills
+
+Bachelor's degree in engineering, computer science, information technology, or other data science/analytics fields. 
+2+ years of hands-on experience in developing applications using Python. 
+High level of proficiency in Python and relevant packages for data handling and manipulation. It is essential that the candidate has hands-on experience and in-depth knowledge of libraries like Pandas and NumPy. 
+Strong background in data structures, algorithms, and data engineering, with experience in data and technology platforms. 
+Strong analytical and problem-solving skills. 
+Excellent communication, presentation, interpersonal, and organizational skills.
+
+Preferred Qualifications, Capabilities, And Skills
+Understanding of libraries for web scraping, such as BeautifulSoup and Selenium, will be a plus. 
+Detail-oriented, with a highly disciplined approach to processes and controls. 
+
+2
+Designing and implementing scalable data architectures using AWS services
+Building and maintaining end-to-end data pipelines (batch and streaming)
+Ensuring data quality, integrity, and security across data platforms
+Optimizing data storage and processing for performance and cost efficiency
+Collaborating with cross‑functional teams to understand data requirements and translate them into technical solutions
+Supporting analytics, reporting, and machine learning use cases with well-structured datasets
+Monitoring, troubleshooting, and improving existing data workflows and systems
+
+Top 5 Technical Skills Required
+
+AWS Data Services – Strong hands-on experience with services such as S3, Glue, Redshift, Athena, Lambda, and EMR
+Data Engineering & ETL – Experience building scalable ETL/ELT pipelines using Python, Spark, or SQL
+Database & Data Warehousing – Solid knowledge of relational and NoSQL databases, data modeling, and warehouse concepts
+Big Data & Streaming – Experience with big data frameworks and streaming technologies (e.g., Spark, Kafka, Kinesis)
+DevOps & Automation – Familiarity with CI/CD, Infrastructure as Code (Terraform or CloudFormation), and monitoring tools
+
+3
+Strong understanding of LLMs, RAG, agentic workflows, and context engineering. 
+Knowledge of MCP (Model Context Protocol) design and integration patterns. 
+Ability to build AI-ready retrieval pipelines for structured and unstructured data. 
+Understanding prompt/context construction, grounding, and output control. 
+Data modeling, schema design, transformation, and orchestration. 
+Experience with APIs, event-driven integration, batch, and streaming pipelines. 
+trong hands-on experience in data engineering and data pipelines with expertise in structured, semi-structured, and unstructured data. 
+Deep understanding of role-based and policy-based access control with strong knowledge of metadata management. 
+Experience with data lineage, provenance, ownership, classification, and freshness tracking building scalable, resilient, production-grade integrations. 
+Knowledge of latency, performance optimization, resiliency, and cost management. 
+Familiarity with cloud and platform ecosystems such as AWS / Azure / GCP. 
+
+4
+Key Responsibilities
+Build and maintain web data collection pipelines for public sources such as event websites, sponsor pages, speaker directories, exhibitor lists, agendas, and landing pages
+Develop LLM-assisted extraction workflows to pull structured information from messy or inconsistent web pages
+Use APIs, scraping tools, and browser automation to collect data reliably across static and dynamic websites
+Store extracted data in a clean, usable format across databases, spreadsheets, or other internal systems
+Enrich and standardise raw data, including company names, job titles, industries, locations, event metadata, and taxonomy mapping
+Clean, validate, deduplicate, and QA collected data before it enters downstream workflows
+Debug failed jobs, broken selectors, parsing issues, rate limits, and workflow errors
+Work with internal stakeholders to improve data coverage, accuracy, and usability
+Document workflows, extraction logic, schemas, prompts, and SOPs so systems are maintainable over time
+Support the ongoing improvement of Eventible’s internal data and automation stack
+
+
+Requirements
+2–4 years of experience in data engineering, web scraping, automation engineering, backend-heavy data workflows, or similar hands-on roles
+Strong working knowledge of Python
+Experience with web scraping, parsing, and structured data extraction from HTML, JSON, APIs, or public websites
+Comfortable using tools and libraries such as Requests, BeautifulSoup, Playwright, Selenium, Scrapy, or equivalent
+Comfortable working with LLM APIs for extraction, classification, cleanup, enrichment, or validation tasks
+Able to read API documentation and make working GET/POST calls independently
+Experience storing and handling data in databases or data stores such as Postgres, MySQL, MongoDB, Supabase, BigQuery, or similar
+Strong data cleaning and QA instincts, including handling duplicates, inconsistent naming, missing fields, and edge cases
+Good working knowledge of Google Sheets / Excel for validation, reconciliation, and quick analysis
+Able to work independently, debug problems, and ship reliable solutions without heavy hand-holding
+
+
+Good to Have
+Experience scraping dynamic sites or sites protected by inconsistent page structures
+Familiarity with tools such as Apify, Firecrawl, Browserbase, Postman, n8n, Zapier, or Make
+Basic understanding of proxies, rate limits, retries, job scheduling, and anti-breakage patterns
+Experience with cloud storage, cron jobs, containerised jobs, or lightweight backend deployment
+Exposure to taxonomy mapping, entity resolution, or enrichment workflows
+
+5
+zure Databricks – PySpark, SQL, Delta Lake
+ Strong experience in Semantic Modeling & Metrics Layer design
+ Hands-on with Databricks Genie / GenAI-based BI workflows
+ Databricks One (Unified BI Experience)
+ Prompt Engineering / Instruction tuning for AI systems
+ Python (Pandas, PySpark, FastAPI)
+ Azure Data Factory (ADF) for ETL pipelines
+ Strong SQL and data modeling skills
+
+
+Good to Have
+
+ Cosmos DB / MongoDB (NoSQL concepts)
+ Azure Data Explorer (KQL)
+
+6
+What You Will Do
+
+Design, develop, and maintain ETL/ELT pipelines to ingest, transform, and load large datasets into GCP-based platforms (e.g., BigQuery, Cloud Storage) 
+Optimise data pipelines for performance, reliability, and scalability 
+Develop and manage data models, schemas, and storage solutions aligned with best practices 
+Leverage GCP services such as Cloud Composer, Dataflow, Pub/Sub, and Cloud Functions to build automated workflows 
+Implement data validation, cleansing, and quality checks to maintain accuracy and integrity 
+Collaborate with data scientists, analysts, and business stakeholders to define and execute data requirements 
+Set up monitoring systems to track pipeline performance and ensure timely delivery 
+
+
+What Skills You Need
+
+Proficiency in Python for building and deploying data processing scripts 
+Strong expertise in GCP services, especially BigQuery, Cloud Storage, Cloud Functions, Cloud Composer, and Pub/Sub 
+Experience with SQL for querying and processing data 
+Familiarity with workflow orchestration tools like Apache Airflow 
+Knowledge of version control systems (e.g., Git) 
+Excellent communication and stakeholder management skills 
+
+7
+Core Technical Skills
+
+SQL proficiency (non-negotiable; look for window functions, query optimization, not just basic SELECTs)
+At least one strong programming language (Python or Scala/Java)
+Data pipeline/ETL-ELT tools (Airflow, dbt, Dagster, Luigi)
+Distributed processing frameworks (Spark, Flink, sometimes Hadoop for legacy)
+Cloud platforms (AWS, GCP, or Azure) and their data services (Redshift, BigQuery, Snowflake, Databricks)
+
+Data modeling & architecture
+
+Understanding of dimensional modeling, normalization, star/snowflake schemas
+Experience with both batch and streaming architectures
+Knowledge of data warehousing vs. data lake vs. lakehouse concepts
+Familiarity with file formats (Parquet, Avro, ORC) and why they matter
+
+Engineering fundamentals (separates good from average)
+
+Version control (Git), CI/CD practices
+Code quality: testing, modularity, documentation
+Infrastructure-as-code (Terraform) and containerization (Docker, Kubernetes)
+Understanding of data quality, observability, and monitoring
+
+Signals of depth vs. surface knowledge
+
+Can they explain why they chose a tool, not just that they used it?
+Evidence of handling scale (data volumes, latency requirements, cost optimization)
+Ownership of end-to-end pipelines vs. only writing isolated scripts
+Awareness of data governance, lineage, and privacy/compliance
+
+Soft signals
+
+Collaboration with analysts, data scientists, and business stakeholders
+Ability to translate ambiguous requirements into reliable pipelines
+Communication clarity in how they describe past work
+
+8
+Database Design and Development:
+ 
+Design and develop database architectures to support business requirements
+ 
+Develop and maintain database models, including entity-relationship diagrams and schema definitions
+ 
+Implement database security measures to ensure data integrity and confidentiality
+ETL Pipeline Development:
+ 
+Design and develop ETL pipelines to extract, transform, and load data from various sources
+ 
+Develop and maintain ETL scripts using Python and other programming languages
+ 
+Ensure data quality and integrity throughout the ETL process
+Data Integration and Migration:
+ 
+Integrate data from various sources, including APIs, files, and databases
+ 
+Develop and execute data migration plans to ensure seamless data transition
+Database Performance Optimization:
+ 
+Analyze and optimize database performance, including query optimization and indexing
+ 
+Implement caching and other techniques to improve database performance
+Collaboration and Communication:
+ 
+Work closely with development teams to ensure database systems meet application requirements
+ 
+Communicate database design and implementation plans to stakeholders
+ 
+Provide technical guidance and support to junior team members
+ 
+
+Technical Requirements:
+
+Programming Languages:
+ PLSQL
+ Python
+ PySpark
+Database Management Systems:
+ 
+Databricks
+ Experience with relational databases (e.g. MySQL, PostgreSQL, Oracle)
+ETL Tools:
+ Experience with any open source ETL tools
+Data Formats:
+ Experience with various data formats (e.g. CSV, JSON, Avro, Parquet)
+Operating Systems:
+ Familiarity with AWS cloud-based platforms
+
+9
+Key Responsibilities
+
+Data Pipeline Development: Design, build, and maintain efficient and scalable data pipelines to process structured and unstructured data.AWS Cloud Services: Utilize AWS services 
+such as S3, Lambda, CloudWatch, Kinesis, EMR, RDS and EC2 to store, process, and analyze large datasets.Data Integration: Collaborate with internal teams to 
+integrate and consolidate data from various sources into a centralized data warehouse or data lake. This includes integrating third-party data sources via API, webhooks and automating the process of pushing data into your systemsETL Processes: Develop ETL (Extract, Transform, Load) processes for data integration and transformation, leveraging AWS tools like AWS Glue or custom Python/Scala scripts.Data Warehousing: Implement and manage data warehousing solutions, with experience in AWS Redshift or other cloud-based databases.Automation & Optimization: Automate data processing tasks and optimize the performance of data workflows.Collaboration: Work closely with data analysts and stakeholders to ensure that data solutions meet business requirements.Monitoring & Maintenance: Monitor data pipelines and ensure data availability, quality, and performance. Troubleshoot issues as needed.Documentation: Document data engineering processes, systems, pipelines, and workflows. Ensure all code, processes, and procedures are clearly explained and accessible for future reference or team members.Best Practices: Maintain high standards for code quality and documentation to ensure ease of collaboration, support, and long-term maintainability of data systems.
+
+Qualifications And Skills
+AWS Certifications 
+(e.g. AWS Certified Data Engineer)Experience: 4+ years of experience in a data engineering role with a focus on AWS cloud services, infrastructure management, 
+and data warehousing solutionsExperience in integrating third-party systems and services via webhooks for data ingestion.Experience in developing ETL processes 
+and working with large-scale datasets.Strong experience with SQL and database technologies, particularly in relational databases.2+ years of experience in handling Postgres Database.Experience with Python, PySpark, Scala, or other programming languages for data engineering tasks.Proven ability to write clear, comprehensive documentation for complex data engineering systems and workflows.Version Control: Knowledge of Git or other version control systemsProblem-Solving: Strong analytical and problem-solving skills.Documentation Tools: Familiarity with documentation tools like Confluence, Markdown, or Jupyter Notebooks for writing clear, organized technical documentation.Excellent communication skills to collaborate with cross-functional teams.
+
+10
+Key Responsibilities
+Design, construct, install, and maintain large-scale data processing systems and data lakes/warehouses.
+
+Build scalable and reliable ETL/ELT pipelines to ingest data from diverse sources.
+Ensure data quality and implement data governance and security standards.
+Collaborate with Data Scientists to understand data requirements for modeling.
+Optimize data systems for performance and cost.
+Work with data architecture on data modeling and schema design.
+Qualifications
+
+Bachelor’s or Master’s in Computer Science or a related field.
+3+ years of experience in a Data Engineer role.
+Expert-level proficiency in SQL and experience with big data technologies (e.g.,Spark, Hadoop, Kafka).
+Strong programming skills in Python, Scala, or Java.
+Experience with cloud data services (e.g., AWS Redshift/S3, Azure Synapse/DataLake, GCP BigQuery).
+Knowledge of data modeling and data warehousing concepts.
+
+11
+Required Skills
+
+ Python ETL — Pandas, NumPy, data modelling, API integrations
+ SQL — Complex queries, schema design, performance tuning
+ GCP — BigQuery, Cloud Storage, CloudRun, Secret Manager
+ Data Lake Design — Ingestion from ERP/CRM systems (NetSuite, Salesforce), schema evolution, data quality
+ REST API — Development and consumption (OAuth, webhooks)
+ Git & CI/CD — Version control and deployment basics
+
+Preferred Skills
+
+ AI Agent Development — Tool-calling agents, MCP servers, LLM APIs (Claude, Gemini, OpenAI)
+ Machine Learning — Time series forecasting, predictive modelling (Prophet, XGBoost, SARIMAX)
+ BI Tools — Qlik or Looker
+ Orchestration — Cloud Scheduler, Airflow, or cron-based job pipelines
+
+Key Responsibilities
+
+ Build and maintain data lake on BigQuery — ingestion, transformation, scheduling
+ Design and implement ETL pipelines (Python) across banking, ERP, and CRM sources
+ Experiment with and deploy ML models for cash forecasting and business predictions
+ Develop AI agents and MCP tool integrations using LLM APIs
+ Ensure data quality, monitoring, and alerting across pipelines
+
+12
+Key Skills Required
+
+Extensive hands-on experience with Azure Data Lake (including Blob Storage and Delta), Azure Synapse Analytics, and Databricks.
+Proven expertise in SQL/Azure SQL data warehousing and advanced query optimisation. Strong background in data engineering practices, including release management, environment controls, and CI/CD pipeline orchestration.
+Proficiency in Python and Spark for data processing and automation.
+Ability to translate business requirements into effective data and analytics solutions, working directly with stakeholders.
+Proven expertise in applying AI and machine learning techniques to data engineering challenges, with a track record of delivering automation and innovation through production grade AI-driven solutions.
+Experience with container apps (e.g., Azure Container Apps, Docker, or Kubernetes) for deploying and managing scalable data and AI solutions.
+
+Skills: data factory,,data engineer,data engineering,synapse analytics,databricks,analytics
+
+13
+Key Responsibilities
+
+Design and build scalable data pipelines for ML model training and inference
+Develop ETL/ELT processes for recruitment data from multiple sources
+Implement data quality checks, validation frameworks, and monitoring
+Build and maintain feature stores and feature engineering pipelines
+Design databases and data warehouse schemas optimized for ML and analytics
+Implement data governance, security, and compliance measures
+Optimize data storage and query performance for large scale datasets
+Build data APIs and infrastructure for real-time feature serving
+Document data lineage, dictionaries, and governance policies
+Collaborate with ML engineers to understand data requirements and optimize
+
+Required Skills & Experience
+
+3-5 years of data engineering experience in production environments
+Strong proficiency in SQL and query optimization
+Experience with data pipeline orchestration tools (Airflow, Prefect, dbt, etc.)
+Knowledge of big data technologies (Spark, Hadoop) or cloud data solutions (Snowflake, BigQuery)
+Proficiency in Python or Scala for data processing
+Understanding of data warehouse design and dimensional modeling
+Knowledge of databases (both relational and NoSQL)
+Experience with version control and CI/CD practices
+Strong problem-solving and communication skills
+
+Nice to Have
+
+Experience with ML infrastructure and feature stores (Tecton, Feast, etc.)
+Knowledge of cloud platforms (AWS, GCP, Azure)
+Experience with real-time streaming data (Kafka, Kinesis)
+Understanding of data governance and compliance (GDPR, CCPA)
+HR Tech or Vendor Management System domain knowledge
+
+14
+Responsibilities
+
+Design, build, and maintain ETL/ELT pipelines that ingest data from third-party APIs and internal systems
+Develop transformation logic using Python and SQL to clean, normalize, enrich, and model data for downstream applications and analytics
+Build and maintain serverless data workflows in AWS using Lambda, API Gateway, S3, RDS/PostgreSQL, and Step Functions
+Integrate external API data with internal data models, ensuring schema alignment, mapping consistency, and data integrity
+Partner with backend engineering teams to expose transformed data through APIs and services
+Optimize SQL queries, pipeline performance, and cloud resource usage for efficiency and cost control
+Implement data validation, monitoring, and quality controls to ensure reliable pipeline performance
+Troubleshoot and resolve integration failures, transformation issues, and data inconsistencies
+Maintain documentation for data models, transformation logic, and workflow architecture
+
+Required Qualifications
+
+3+ years of experience in Data Engineering, Data Integration, Backend Engineering, or a related technical role
+Strong SQL skills including complex joins, window functions, query optimization, and performance tuning
+Solid Python experience for ETL/ELT development, scripting, and data transformation
+Experience with JavaScript or TypeScript in backend, integration, or serverless environments
+Hands-on experience building ETL/ELT pipelines in cloud-based environments
+Experience integrating REST APIs and transforming external schemas into internal data models
+Practical AWS experience, especially Lambda, API Gateway, S3, and RDS/PostgreSQL
+Strong troubleshooting, debugging, and problem-solving skills
+
+Preferred Qualifications
+
+Experience with dbt or similar transformation frameworks
+Experience with PostgreSQL in operational or analytics-focused environments
+Familiarity with serverless and event-driven architecture patterns
+Experience supporting analytics platforms, dashboards, or data products
+
+Key Technologies
+
+Python, SQL, JavaScript/TypeScript, AWS Lambda, API Gateway, S3, RDS/PostgreSQL, Step Functions, REST APIs, ETL/ELT, Data Modeling, Data Quality Monitoring
+
+15
+Key Responsibilities
+
+ Design, develop, and maintain data pipelines to support data integration from various sources.
+ Implement ETL/ELT processes for extracting, transforming, and loading data into data warehouses and data lakes.
+ Work with Azure cloud services including Azure Data Factory, Azure Synapse Analytics, SQL Managed Instance.
+ Manage and optimize on-premises databases using SQL Server, SSIS, and other related tools.
+ Ensure data quality, governance, and security are maintained across all environments.
+ Collaborate with data scientists, analysts, and other stakeholders to understand data requirements.
+ Monitor and troubleshoot data pipelines for performance and accuracy.
+ Participate in data modeling, schema design, and optimization of complex queries.
+ Automate data workflows and optimize data storage solutions.
+
+Required Skills & Qualifications
+
+ Bachelor’s degree in Computer Science, Information Technology, or a related field
+ 3-5 years of experience in data engineering or a related field.
+ Strong knowledge of ETL/ELT processes, data integration, and data warehousing.
+ Proficiency in Azure cloud technologies such as Azure Data Factory, Azure Synapse Analytics/MS Fabric, and Azure Storage
+ Hands-on experience with Snowflake advanced features is a plus.
+ Experience with on-premises technologies such as SQL Server, SSIS, and Power BI or Tableau.
+ Strong SQL skills for querying and transforming data.
+ Experience with scripting languages (e.g., Python or PowerShell) for automation.
+ Familiarity with version control systems like Git.
+ Strong problem-solving skills with the ability to work in a fast-paced environment.
+ Excellent communication skills for collaborating with cross-functional teams.
+
+Preferred Qualifications
+
+ Experience with data governance and security best practices.
+ Experience with other cloud platforms (AWS, Google Cloud) is an advantage.
+
+16
+Role Summary
+
+Build and maintain the enterprise data lake, design ETL pipelines, develop ML models for forecasting, and create AI agents/MCP integrations using LLM APIs.
+
+Required Skills
+
+ Python ETL — Pandas, NumPy, data modelling, API integrations
+ SQL — Complex queries, schema design, performance tuning
+ GCP — BigQuery, Cloud Storage, CloudRun, Secret Manager
+ Data Lake Design — Ingestion from ERP/CRM systems (NetSuite, Salesforce), schema evolution, data quality
+ REST API — Development and consumption (OAuth, webhooks)
+ Git & CI/CD — Version control and deployment basics
+
+Preferred Skills
+
+ AI Agent Development — Tool-calling agents, MCP servers, LLM APIs (Claude, Gemini, OpenAI)
+ Machine Learning — Time series forecasting, predictive modelling (Prophet, XGBoost, SARIMAX)
+ BI Tools — Qlik or Looker
+ Orchestration — Cloud Scheduler, Airflow, or cron-based job pipelines
+
+Key Responsibilities
+
+ Build and maintain data lake on BigQuery — ingestion, transformation, scheduling
+ Design and implement ETL pipelines (Python) across banking, ERP, and CRM sources
+ Experiment with and deploy ML models for cash forecasting and business predictions
+ Develop AI agents and MCP tool integrations using LLM APIs
+ Ensure data quality, monitoring, and alerting across pipelines
+
+17
+Roles & Responsibilities
+Design, develop, and optimize data ingestion and transformation pipelines using Python.
+Apply OOP principles to build modular, maintainable, and reusable data components.
+Work with distributed systems (e.g., Hadoop/Spark) for processing large-scale datasets.
+Develop and enforce data quality, testing, and validation frameworks.
+Collaborate with analysts, data scientists, and product teams to ensure data availability and reliability.
+Participate in code reviews, CI/CD workflows, and infrastructure automation to maintain high engineering standards.
+Contribute to ongoing evolution of data architecture and help integrate with cloud-based data ecosystems.
+
+Technical Skills
+Python Programming
+Strong grasp of object-oriented design, modular code practices, and design patterns.
+Experience with libraries/frameworks such as pandas, PySpark, dask, or custom ETL frameworks.
+Proficiency in writing unit-tested, well-documented, and scalable code (pytest, unittest).
+Data Engineering & Ecosystem
+Experience in building and maintaining ETL/ELT pipelines using Python.
+Exposure to Hadoop or Spark ecosystems for distributed data processing.
+Solid understanding of SQL and working with relational or analytical databases (e.g., PostgreSQL, Redshift).
+Familiarity with CI/CD pipelines (Jenkins, GitHub Actions) and Infrastructure as Code (Terraform).
+Basic exposure to AWS data services like S3, Lambda, Step Functions, Glue, or DynamoDB.
+
+Qualifications
+Bachelor’s or master’s degree in engineering or technology or related field.
+3–6 years of hands-on experience in data engineering or backend development.
+Proven track record of Python-based pipeline development and distributed data processing.
+Strong foundation in data modeling, data quality, and pipeline orchestration concepts.
+Excellent problem-solving and communication skills, with an ownership-driven mindset.
+
+Desired Qualifications
+Experience with Apache Airflow, Luigi, or Prefect for workflow orchestration.
+Exposure to real-time data streaming (Kafka, Kinesis).
+Familiarity with containerization tools (Docker, Kubernetes).
+Knowledge of data governance, cataloguing and metadata management.
+
+18
+Strong proficiency in Python and SQL, with experience designing and maintaining ETL pipelines, optimizing query performance, and modeling data across platforms such as Athena, AuroraDB, and RDS. 
+Solid understanding of AWS services including Glue, Lambda, API Gateway, DynamoDB, Athena, RDS, Kinesis, and SageMaker, and familiarity with infrastructure-as-code using Terraform. 
+Demonstrated expertise in ensuring data quality and reliability through validation, monitoring, and robust testing practices (e.g., Pytest). 
+Experience with Power BI and data visualization tools is a plus. 
+Ability to quickly learn new technologies and understand business processes, with a strong problem-solving mindset and a proactive, self-driven approach. 
+Excellent communication skills in English, with the ability to collaborate effectively across virtual teams and engage both technical and business stakeholders.
+
+19
+Strong Python coding skills with basic knowledge of algorithms/data structures and their application. 
+Strong understanding of Data Engineering concepts including ETL, ELT, Data Lake, Data Warehousing, and Data Pipelines.
+Experience designing and implementing Data Lakes, Data Warehouses, and Data Marts that support terabytes scale data.
+A track record of implementing Data Pipelines on public cloud environments (AWS/GCP/Azure) is highly desirable
+A clear understanding of Database concepts like indexing, query performance optimization, views, and various types of schemas.
+Hands-on SQL programming experience with knowledge of windowing functions, subqueries, and various types of joins.
+Experience working with Big Data technologies like PySpark/ Hadoop
+A good team player with an ability to communicate with clarity
+Show us your git repo/ blog! 
+
+20
+Required Skills
+3+ years of hands-on experience as a Data Engineer.
+ Strong proficiency in Python and PySpark programming for data engineering tasks.
+ In-depth knowledge of ETL processes and data pipeline architectures.
+ Experience with Airflow or Step Functions for orchestration and scheduling.
+ Solid experience working with AWS services.
+ Proficiency in building and maintaining CI/CD pipelines
+ Experience with data modelling, database design, and querying.
+ Strong problem-solving skills, with the ability to troubleshoot and optimize complex data pipelines.
+
+Bonus Skills
+Knowledge of cloud platforms (e.g., AWS, GCP).
+ Experience with containerization and Kubernetes.
+ Experience in data security, encryption, and compliance best practices.
+ Strong communication and collaboration skills.
+
+Responsibilities
+Design, build, and maintain scalable and efficient ETL/ELT pipelines to process large-scale datasets.
+ Implement and manage workflow automation and orchestration using Apache Airflow or Step Functions.
+ Build and optimize data infrastructure using AWS services.
+ Integrate and manage data warehouses.
+ Design and develop dynamic and interactive dashboards using PowerBI, Metabase, and Superset, to present insights.
+ Develop and maintain CI/CD pipelines for seamless deployment and continuous integration of data solutions.
+ Monitor and troubleshoot data pipeline issues, ensuring data quality and consistency.
+ Leverage best practices for data governance, security, and compliance in cloud environments.
+ Collaborate with data scientists, analysts, and other stakeholders to understand data needs and deliver reliable data solutions.
+
+Skills:- Data engineering, Apache Airflow, ETL, CI/CD, Amazon Web Services (AWS) and PySpark
+
+21
+Technical Expertise
+
+Strong proficiency in SQL and Python 1 2.
+Experience with distributed data processing frameworks (e.g., Spark, Flink) 1.
+Familiarity with cloud data ecosystems (AWS, Azure, GCP) 1.
+Experience working with ETL/ELT orchestration tools.
+Understanding of data modeling, metadata management, and governance.
+Soft Skills
+
+Strong problem-solving and analytical skills.
+Ability to communicate complex data topics to non‑technical audiences 4.
+Collaborative mindset and stakeholder engagement skills.
+
+22
+Key Responsibilities
+
+Design, develop, and maintain scalable ETL pipelines on self-managed infrastructure to process large datasets.
+Manage and optimize data workflows to handle terabytes of data, ensuring high performance and reliability.
+Use Apache Spark (preferred) and/or Apache Flink to build robust and resilient data processing solutions.
+Integrate, clean, and transform data from multiple sources to ensure smooth data flow.
+Work closely with data scientists, analysts, and stakeholders to provide actionable insights.
+Monitor, troubleshoot, and optimize ETL processes and data pipelines for operational excellence.
+Ensure data quality, consistency, and performance across all workflows.
+
+Shared Responsibilities
+
+Participate in code reviews and maintain a high standard of code quality.
+Collaborate with QA engineers to ensure reliable, production-ready software delivery.
+Stay updated with industry trends and emerging technologies.
+Mentor junior engineers and foster a culture of knowledge sharing within the team.
+
+Qualifications
+
+2+ years of experience in developing ETL pipelines using Apache Spark (preferred) and/or Apache Flink.
+Experience with big data caching solutions like ScyllaDB, Aerospike.
+Strong understanding of data lake architectures and tools like Delta Lake.
+Proven ability to work with terabytes of data in distributed environments.
+Proficiency in Scala, Python, or Java.
+Experience with cloud platforms (AWS S3, Azure Data Lake, Google BigQuery).
+Strong knowledge of data modeling, SQL, and data warehousing.
+Familiarity with version control (Git) and CI/CD workflows.
+Excellent problem-solving skills and the ability to work in a collaborative, fast-paced environment.
+Experience with Apache Kafka and Apache Airflow is a plus.
+
+23
+
+Pipeline Development & Reliability
+
+Design, build, and maintain production-grade ETL/ELT pipelines that ingest data from APIs, databases, event streams (Kafka/Pub-Sub), and flat files into the central data warehouse.
+Implement idempotent, incremental load patterns with built-in retry logic, dead-letter queues, and SLA-based alerting to ensure zero-data-loss pipelines.
+Own pipeline observability — set up data freshness checks, row-count validations, schema drift detection, and anomaly alerts using tools like Great Expectations or dbt tests.
+
+Data Modelling & Warehouse Design
+
+Translate business requirements into clean dimensional models (star/snowflake schemas) and maintain a well-documented data catalogue.
+Design slowly changing dimensions (SCD Type 1/2), bridge tables, and fact tables optimised for analytical query patterns.
+Enforce partitioning, clustering, and materialised view strategies to keep warehouse costs under control while maintaining sub-second query performance.
+
+Code Quality & Engineering Best Practices
+
+Write clean, modular, well-tested Python and SQL code. Follow DRY principles, use version control (Git), and participate in peer code reviews.
+Build reusable transformation frameworks using dbt or equivalent tooling, with proper documentation and testing at every layer (staging → intermediate → mart).
+Containerise data services with Docker and automate deployments via CI/CD pipelines (GitHub
+
+Actions / GitLab CI).
+
+BI, Visualization & Analytics
+
+Build interactive dashboards and analytical tools using Streamlit, enabling stakeholders to explore metrics, run ad-hoc analyses, and make data-driven decisions without engineering dependency.
+Design and maintain BI layers — semantic models, KPI definitions, and pre-aggregated mart tables that serve as the single source of truth for reporting across teams.
+Translate raw data into compelling visual narratives using libraries like Plotly, Matplotlib, or Altair; present findings to both technical and non-technical audiences.
+
+Collaboration & Communication
+
+Partner with product managers, analysts, and data scientists to understand data needs and proactively identify gaps in current data coverage.
+Document data lineage, transformation logic, SLAs, and known limitations in a shared knowledge base to enable self-service analytics.
+Contribute to internal engineering guilds, knowledge-sharing sessions, and post-incident reviews for pipeline failures.
+
+Requirements
+
+Strong SQL skills with expertise in complex queries, performance optimization, and cost-efficient design on cloud data warehouses (BigQuery, Redshift).
+Strong Python scripting for data ingestion, transformation, and validation, with hands-on experience in Pandas, SQLAlchemy, APIs, and automation.
+ETL/ELT- End-to-end ownership of data pipelines, including ingestion, transformation, and loading, with understanding of incremental loads, and backfills.
+Data Modelling- Ability to design dimensional and transactional data models (star/snowflake, SCDs) and translate business needs into optimized table structures.
+
+Good To Have
+
+Airflow, dbt, Docker, CI/CD
+GCP/AWS, data warehousing concepts
+BI tools / Streamlit / visualization
+
+24
+Key Responsibilities
+
+Design, develop, and maintain data pipelines and ETL/ELT workflows using GCP-native tools and services.
+Build and optimize data warehouses using Snowflake.
+Write complex and efficient SQL queries for data transformation, analysis, and reporting.
+Collaborate with analysts, data scientists, and business stakeholders to understand data needs and deliver reliable solutions.
+Implement data governance, security, and monitoring best practices across GCP projects.
+Tune queries and optimize performance of large-scale datasets.
+Automate workflows using Cloud Composer (Airflow) or similar orchestration tools. 
+
+Required Skills & Qualifications
+
+3+ years of experience in a data engineering or data platform role.
+Strong hands-on experience with Snowflake data warehousing
+Expert-level skills in SQL — able to write optimized, scalable, and complex queries.
+Experience with data modeling (star/snowflake schema), partitioning, clustering, and performance tuning in a data warehouse.
+Familiarity with modern ELT tools such as dbt, Fivetran, or Cloud Data Fusion.
+Experience in Python or similar scripting language for data engineering tasks.
+Understanding of data governance, privacy, and Google Cloud Platform services, especially BigQuery, Cloud Storage, Dataflow, Pub/Sub, Composer.
+
+25
+Key Job Responsibilities
+
+ Architecture design and implementation of next generation data pipelines, analytics, and BI solutions
+ Manage AWS resources including RDS, EMR, MWAA, and Lambda
+ Build and deliver high quality data architecture and pipelines to support business analysts and data scientists
+ Interface with other technology teams to extract, transform, and load data from a wide variety of data sources
+ Continually improve ongoing reporting and analysis processes, automating or simplifying self-service support for customers
+
+Basic Qualifications
+
+ 5+ years of data engineering experience
+ Experience with data modeling, warehousing and building ETL pipelines
+ Experience programming with at least one modern language, preferably Python
+ Experience working on and delivering end to end projects independently
+ Knowledge of distributed systems as it pertains to data storage and computing
+ 3+ years of analyzing and interpreting data with Postgres, NoSQL etc. experience
+ 3+ Years of hands-on experience with big data framework and storage mechanisms like Apache Spark, Iceberg, EMR, Glue, Data Lake, and BI tools like Quicksight
+ Infrastructure as Code using Terraform and Github actions
+ Geospatial and time series data experience
+ Monitoring platforms, especially AWS CloudWatch
+
+26
+KEY RESPONSIBILITIES:
+
+Develop, test, and maintain efficient Python applications. 
+Design, develop, and maintain ETL pipelines for efficient data extraction, transformation, and loading. 
+Implement and integrate APIs, web scraping techniques, and database queries to extract data from various sources. 
+Design and implement algorithms for data processing, transformation, and analysis. 
+Write optimized SQL queries and work with relational databases to manage and analyse large datasets. 
+Collaborate with cross-functional teams to understand technical requirements and deliver high-quality solutions. 
+Ensure code quality, performance, and scalability through best practices and code reviews. 
+Stay updated with the latest advancements in Python, data engineering, and backend development. 
+
+REQUIRED QUALIFICATIONS:
+
+Bachelor’s/Master’s degree in Computer Science, Engineering, or a related field. 
+3–5+ years of hands-on experience as Data Engineer using Python
+Proficiency in Python frameworks and libraries such as Pandas, NumPy, and Scrapy. 
+Experience with Data Visualization tools such as Power BI, Tableau 
+Strong understanding of relational databases and SQL. 
+Experience working with cloud platforms such as AWS
+Strong problem-solving skills with an analytical mindset. 
+Excellent communication skills and the ability to work in a collaborative team environment. 
+
+27
+Key Responsibilities
+Design, construct, install, and maintain large-scale data processing systems and data lakes/warehouses.
+Build scalable and reliable ETL/ELT pipelines to ingest data from diverse sources.
+Ensure data quality and implement data governance and security standards.
+Collaborate with Data Scientists to understand data requirements for modeling.
+Optimize data systems for performance and cost.
+Work with data architecture on data modeling and schema design.
+
+Qualifications
+Bachelor’s or Master’s in Computer Science or a related field.
+3+ years of experience in a Data Engineer role.
+Expert-level proficiency in SQL and experience with big data technologies (e.g.,Spark, Hadoop, Kafka).
+Strong programming skills in Python, Scala, or Java.
+Experience with cloud data services (e.g., AWS Redshift/S3, Azure Synapse/Data
+Lake, GCP BigQuery).
+Knowledge of data modeling and data warehousing concepts.
+
+28
+Technical Expertise
+Strong proficiency in SQL and Python 1 2.
+Experience with distributed data processing frameworks (e.g., Spark, Flink) 1.
+Familiarity with cloud data ecosystems (AWS, Azure, GCP) 1.
+Experience working with ETL/ELT orchestration tools.
+Understanding of data modeling, metadata management, and governance.
+
+Soft Skills
+Strong problem-solving and analytical skills.
+Ability to communicate complex data topics to non‑technical audiences 4.
+Collaborative mindset and stakeholder engagement skills.
+
+Preferred Certifications
+Google Professional Data Engineer
+Microsoft Certified: Azure Data Engineer Associate
+AWS Certified Data Analytics – Specialty
+
+29
+Role & Responsibilities
+Design, develop, and maintain scalable data pipelines for batch and real-time ingestion across multiple source systems.
+Build and optimize data models in cloud data warehouses (Snowflake, BigQuery, Redshift) and data lakes (S3, ADLS).
+Automate ETL/ELT workflows using Apache Airflow, AWS Glue, or Azure Data Factory with monitoring and alerting.
+Collaborate with analytics, data science, and product teams to translate business requirements into efficient, reusable data assets.
+Ensure data quality, governance, and lineage through metadata tagging, testing frameworks, and documentation.
+
+Skills & Qualifications
+Strong experience in Python and SQL
+Hands-on experience with ETL/ELT processes and data pipelines
+Experience with cloud platforms like AWS / GCP / Azure
+Knowledge of data warehousing concepts (Snowflake, BigQuery, Redshift, etc.)
+Familiarity with tools like dbt, Airflow, or similar
+Good English communication skills
+Problem-solving mindset and ability to work in a team
+Please share an interesting list of candidates.
+Experience in data modeling and performance optimization
+Exposure to real-time data processing or streaming tools
+Understanding of data governance and data quality practices
+Skills: cloud,data,etl,python
+
+30
+What You’ll Be Doing
+
+Developing, and deploying robust ETL/ELT data pipelines using Python and SQL to integrate various 3rd party data sources.
+Automating the integration of 3rd party data sources at scale, ensuring data accuracy and timeliness for our media data warehouse.
+Utilizing Google Cloud Platform (GCP) services such as BigQuery, Cloud Run, and Scheduler for efficient data processing and orchestration.
+Performing data modeling and transformations using dbt and SQL to structure and refine data within the media data warehouse.
+Managing and version controlling pipeline code and configurations using Git, ensuring collaborative development and deployment.
+Troubleshooting and optimizing existing data pipelines to enhance reliability, performance, and scalability.
+Applying infrastructure-as-code principles to manage data resources, potentially using tools like Terraform for environment provisioning.
+Developing or integrating APIs for complex data ingestion and exploring the use of streaming data technologies like Kafka or Pub/Sub for real-time data needs.
+Implementing and maintaining CI/CD pipelines to automate the testing, deployment, and monitoring of data solutions.
+
+Desirable Attributes
+Familiarity with Terraform.
+Experience with API Development.
+Knowledge of streaming data processing concepts (e.g., Kafka, Pub/Sub).
+Familiarity with CI/CD pipelines.
+Relevant GCP certifications are a plus.
+
+31
+Key Responsibilities
+
+Design, develop, and maintain scalable data pipelines and ETL/ELT workflows using Spark, Scala, and Python.
+Build high-performance batch and streaming data processing solutions for large-scale datasets.
+Configure, optimize, and troubleshoot Spark applications, cluster settings, and resource management for maximum performance.
+Develop and manage workflow orchestration using Apache Airflow.
+Implement data engineering solutions on Azure Cloud services.
+Collaborate with data architects, analysts, and business stakeholders to understand data requirements and deliver robust solutions.
+Monitor, maintain, and enhance data pipeline reliability, scalability, and performance.
+Perform code reviews and ensure adherence to coding standards and best practices.
+Troubleshoot production issues and provide timely resolutions.
+Contribute to the design and implementation of data platform architecture and modernization initiatives.
+
+Required Skills
+
+5–8 years of experience in Data Engineering and Big Data technologies.
+Strong hands-on experience with Apache Spark, including:
+Spark architecture and internals
+Spark performance tuning
+Spark configuration and cluster optimization
+Resource allocation and workload management
+Good experience in Scala and/or Python development.
+Experience with Apache Airflow for workflow orchestration and scheduling.
+Strong knowledge of Azure Cloud services and data engineering ecosystem.
+Experience with distributed data processing and large-scale data platforms.
+Good understanding of ETL/ELT concepts and data pipeline development.
+Strong problem-solving and debugging skills.
+Preferred Qualifications
+Experience with Azure Data Lake, Azure Databricks, Azure Synapse, or related Azure data services.
+Knowledge of CI/CD practices and DevOps methodologies.
+Experience working in Agile/Scrum environments.
+Familiarity with data warehousing concepts and data modeling.
+Exposure to real-time data processing frameworks is a plus.
+
+32
+Job Responsibilities
+Design, develop, and maintain scalable data pipelines using AWS services. 
+Design and implement scalable, secure, and resilient MLOps architecture across cloud and on-prem environments 
+Define best practices for model lifecycle management, including versioning, deployment, monitoring, and governance 
+Lead the selection and integration of tools for CI/CD, model registry, feature store, and data pipelines 
+Automate workflows for data ingestion, preprocessing, training, validation, and deployment 
+Establish monitoring and alerting systems for model performance, data drift, and infrastructure health 
+Ensure reproducibility, traceability, and compliance with regulatory standards 
+Work closely with data scientists, data engineers, software developers, and DevOps teams 
+Mentor junior engineers and promote a culture of continuous learning and innovation 
+Translate business requirements into scalable AI/ML solutions 
+Evaluate emerging technologies and frameworks to enhance MLOps capabilities 
+
+Job Requirements
+Bachelor’s/master’s in computer science, Data Engineering, AI/ML, or related field 
+4+ years of experience in software engineering, data engineering, or ML engineering 
+3+ years of hands-on experience in MLOps or ML infrastructure roles. 
+Expertise in cloud platforms (AWS, Azure, GCP) and container orchestration (Docker, Kubernetes) 
+Proficiency in ML frameworks (TensorFlow, PyTorch, Scikit-learn) and MLOps tools (MLflow, Kubeflow, Airflow) 
+Strong programming skills in Python, Bash, and familiarity with infrastructure-as-code (Terraform, CloudFormation) 
+Experience with monitoring tools (Prometheus, Grafana) and logging systems (ELK stack, Fluentd)
+
+33
+WHAT YOU'LL BE DOING: 
+
+Build and operate batch and streaming data pipelines with strong scalability, performance, and fault tolerance. 
+Implement and monitor ETL (Extract, Transform, Load) processes to gather data from various sources. 
+Write clean, testable Python/PySpark code using object-oriented principles and unit testing. 
+Develop and manage databases and data warehouses and optimise database performance and storage across multipul platforms, e.g. Snowflake, PostgreSQL RDS & Aurora. 
+Ensure data quality, integrity, and reliability, whilst adhering to data security best practices. 
+Work closely with data analysts, and other stakeholders to understand data requirements. 
+Collaborate with teammates in an agile, dynamic environment to deliver reliable outcomes
+Partner with Customer Support & Relationship Management for data-related queries and issues, 
+Collaborate with the wider Engineering Team to integrate data solutions into the overall architecture. 
+
+ABOUT YOU: 
+Previous experience in Data Engineering, we're looking for around 3-7 years worth of experience. 
+Strong SQL skills and experience working with relational databases such as Snowflake, PostgreSQL, or MySQL. 
+Experience building and maintaining data pipelines and ETL workflows using technologies such as AWS Glue, AWS Lambda, AWS EMR, Talend, or Azure Data Factory. 
+Strong Python development skills, including experience with AWS SDKs such as Boto3. 
+Experience working with cloud platforms and data services, preferably AWS. 
+A solid understanding of data warehousing, distributed data processing, and modern data architecture principles. 
+Experience within the FinTech, payments, or financial services industry is advantageous but not essential. 
+A proactive mindset, strong problem-solving skills, and a passion for building reliable data solutions at scale. 
+
+34
+Your Role Responsibilities And Duties
+
+Design and implement scalable ETL/ELT pipelines using Azure Data Factory, Databricks, and Synapse Analytics. 
+Develop and manage data warehouse architectures with effective data modelling, transformation logic, and schema design. 
+Build and maintain data pipelines that ingest from Salesforce CRM, Pardot marketing automation, Google Analytics, and SQL Server databases into the data lake. 
+Leverage Python for scripting, automation, data wrangling, and API integrations across enterprise systems. 
+Automate complex data workflows using orchestration tools and CI/CD via Azure Git. 
+Connect Pardot and Google Analytics data to the warehouse to enable unified marketing performance reporting. 
+Collaborate with BI analysts, data scientists, and application teams to deliver end-to-end data solutions. 
+Ensure data quality, compliance, and traceability through logging, validation rules, and proper metadata management. 
+Document data flows, security policies, model definitions, and ML/NLP implementations. 
+
+What You’ll Bring
+
+At least 3+ years of analytics engineering / data engineering, with minimum 2 years of experience in architecting and solutioning
+Expert-level skills with Azure Data Factory, Azure Databricks, and Synapse Analytics. 
+Advanced SQL and T-SQL knowledge via SQL Server; strong experience with stored procedures and performance tuning. 
+Practical experience with Salesforce data extraction using SOQL, REST/Bulk APIs, or connectors such as Informatica. 
+Familiarity with Pardot APIs and syncing marketing data (campaigns, prospects, activities) into a centralised data store. 
+Hands-on experience integrating Google Analytics (GA4) data exports via BigQuery or the GA4 Data API for downstream reporting. 
+Strong Python skills; proficiency with Pandas, SQL Alchemy, Requests, and relevant data engineering libraries. 
+Knowledge of ML/NLP workloads using tools like MLflow, PySpark, and Databricks Notebooks. 
+Ability to translate business requirements into scalable, secure, and well-governed data solutions. 
+Proficiency in Python for scripting ETL logic, REST API calls, data cleaning, and pipeline automation 
+
+Mandatory Skills
+SQL, Python, Pardot Data Pipelines, Google Analytics, Salesforce Integration
+
+35
+Responsibilities
+Design and build scalable organizational data infrastructure and Medallion architecture within a Lakehouse environment
+Develop robust, fault-tolerant ETL/ELT applications for seamless data ingestion, transformation, and distribution to enable analytics, reporting, and AI workloads
+Work with different stakeholders and teams to assist with data related technical solutions and support their data infrastructure needs
+Explore and experiment with new use cases, frameworks, and tools to enhance AI capabilities, ensuring data integrity, quality, and reliability
+Identify and implement infrastructure re-designs to improve scalability, optimize data delivery, and automate manual workflows
+Choose the best tools/services/resources to build robust data pipelines 
+Collaborate with cross-functional teams to understand data requirements, create robust data models, and deliver actionable insights
+Monitor, troubleshoot, and optimize jobs for performance, addressing data pipeline bottlenecks and ensuring cost efficiency
+Broader work or accountabilities may be assigned as needed
+Continuously improve engineering processes, balancing speed, quality, and business impact
+
+Desired Skills
+Cloud architecture principles: compute, storage, networks, security, cost
+Ability to develop REST APIs, Python SDKs or Libraries, Spark Jobs
+Proficiency in using open-source tools, frameworks like FastAPI, Pydantic, Polars, Pandas, Delta Lake, Docker, Kubernetes
+Knowledge of CI/CD, Git, or infrastructure-as-code concepts
+Strong project management skills, with the ability to prioritize tasks and manage multiple projects simultaneously in an Agile environment
+Understanding of how data engineering feeds into Business Intelligence and reporting tools (Power BI/Tableau)
+Strong problem-solving and analytical skills 
+Strategic thinker and strong execution orientation
+Ability to work in cross-functional teams 
+Attention to detail and data quality 
+
+36
+We are looking for an immediate requirement for a DB/Python experienced person with some Reporting exposure also (Power BI preferably)
+DB/Python:
+Required Technologies & Skills
+• 5-10 yrs of professional experience in Cloud native databases, preferably SnowFlake and related technologies.
+• Well versed in Python development.
+• Strong understanding of SQL and ETL flows
+• Exposure preferred to Reporting tools - Power BI specially
+• GenAI Coding Assistant: Experience with coding assistants like copilot, using Agent mode, Skills, etc.
+• Proficiency in scripting languages (e.g., Shell, Bash, PowerShell).
+• Familiarity with version control systems (e.g., Git).
+• Excellent analytical and problem-solving skills.
+• Data Processing: Pandas, NumPy, SQL, or relevant data manipulation tools
+
+37
+What You’ll Be Doing
+
+Developing, and deploying robust ETL/ELT data pipelines using Python and SQL to integrate various 3rd party data sources.
+Automating the integration of 3rd party data sources at scale, ensuring data accuracy and timeliness for our media data warehouse.
+Utilizing Google Cloud Platform (GCP) services such as BigQuery, Cloud Run, and Scheduler for efficient data processing and orchestration.
+Performing data modeling and transformations using dbt and SQL to structure and refine data within the media data warehouse.
+Managing and version controlling pipeline code and configurations using Git, ensuring collaborative development and deployment.
+Troubleshooting and optimizing existing data pipelines to enhance reliability, performance, and scalability.
+Applying infrastructure-as-code principles to manage data resources, potentially using tools like Terraform for environment provisioning.
+Developing or integrating APIs for complex data ingestion and exploring the use of streaming data technologies like Kafka or Pub/Sub for real-time data needs.
+Implementing and maintaining CI/CD pipelines to automate the testing, deployment, and monitoring of data solutions.
+
+What We Want From You
+Professional experience in data engineering or a similar role.
+Hands-on experience with Google Cloud Platform (GCP) services including BigQuery, Cloud Run, and Scheduler.
+Proficiency in SQL for data manipulation and analysis.
+Strong programming skills in Python.
+Experience with dbt.
+Familiarity with infrastructure-as-code principles.
+Understanding of data warehousing concepts, ETL/ELT processes, and data modeling.
+Experience with version control systems (e.g., Git).
+Excellent problem-solving skills, attention to detail, and a proactive attitude.
+Ability to work independently and as part of a team in a fast-paced environment.
+
+Desirable Attributes
+Familiarity with Terraform.
+Experience with API Development.
+Knowledge of streaming data processing concepts (e.g., Kafka, Pub/Sub).
+Familiarity with CI/CD pipelines.
+Relevant GCP certifications are a plus.
+
+38
+Role Overview
+
+We are looking for a Data Engineer (L2) with solid experience in Python and data ingestion pipelines, and exposure to digital marketing data, particularly the
+Meta Ads ecosystem.
+
+In this role, you will contribute to building and maintaining data pipelines that power marketing analytics, campaign reporting, and lead analysis. You will work 
+closely with senior engineers and business teams to support data needs across performance marketing and growth.This role does not involve campaign execution 
+(buying/bidding), but requires a working understanding of ad platforms, marketing metrics, and lead funnels.
+
+
+Key Responsibilities
+
+Data Engineering & Pipelines
+· Build and maintain data ingestion pipelines from APIs and other data sources
+· Write efficient Python and SQL for data transformation and processing
+· Support ETL/ELT workflows, microservices and ensure timely data availability
+· Troubleshoot pipeline failures and assist in performance improvements
+
+
+Marketing Data Support
+· Assist in ingestion and modeling of data from Meta Ads and similar platforms
+· Help create datasets for:
+o Campaign performance reporting
+o Lead funnel tracking
+· Develop familiarity with:
+o Campaign structure (campaign/ad set/ad level)
+o Basic performance metrics (CTR, CPC, CPA)
+o Conversion tracking concepts
+
+Business Collaboration
+
+· Work with marketing and analytics teams to understand data requirements
+· Support analysis related to lead quality and campaign performance
+· Help translate business needs into data queries and datasets
+
+Data Quality & Maintenance
+· Implement basic data validation checks
+· Monitor pipelines and resolve data issues
+· Maintain documentation for pipelines and datasets
+
+Required Skills & Qualifications
+
+
+Core Technical Skills
+· Proficiency in Python (data processing, API handling)
+· Strong SQL skills
+· Experience with data ingestion from APIs (basic handling of pagination, retries)
+· Familiarity with workflow orchestration tools (e.g., Airflow or similar)
+· Exposure to cloud data warehouses (BigQuery, etc.)
+
+Soft Skills
+· Good problem-solving and debugging skills
+· Ability to work in a collaborative, cross-functional environment
+· Clear communication of technical work and issues
+
+39
+Key Responsibilities
+
+Develop and maintain data pipelines for ingestion and transformation
+Work with Python (PySpark), SQL, and Big Data tools
+Support batch and streaming ETL workflows
+Optimize queries and improve data processing performance
+Collaborate with business teams to understand requirements
+Ensure data quality, integrity, and reliability
+
+Skills Required
+
+Strong knowledge of SQL and Python (Pandas, NumPy)
+Basic to intermediate experience with PySpark / Spark SQL
+Understanding of ETL/ELT pipelines
+Exposure to Hadoop, Hive, and Big Data ecosystems
+Familiarity with Git, CI/CD, and Agile environments
+
+Nice to Have
+
+Basic understanding of data modelling
+Exposure to workflow scheduling tools (Autosys or similar)
+Familiarity with AWS services and SDKs
+
+40
+Strong academic background – minimum of a bachelor’s degree in a technical or quantitative field.
+Practical experience with and understanding of deep neural networks and other machine learning techniques.
+Demonstrated ability to implement data science pipelines and real-time applications in Python
+3+ years of relevant experience as a Data Engineer or similar roles.
+Proficiency with python-based tools like Jupyter notebook, coding standards like pep8.
+Experience with LLM/AI for data processing is a plus
+Exceptional analytical & problem-solving abilities, with a strong attention to detail.
+Good command of English
+Excellent software development skills: ability to convert rough overall use-cases to a working codebase.\
+Motivated by a deep curiosity and passion to learn is a plus.
+Past experience as a data scientist or data engineer in finance or investment profile is a plus.
+Experience with Linux/Unix shell and Git is a plus.
+
+41
+Duties
+
+You will be a core member of analytics platform team responsible for extracting large quantities data from client's IT systems, developing efficient ETL and data management processes, and building architectures for rapid ingestion and dissemination of key data.
+Working on projects and exchanging experiences with your colleagues means you will face new intellectual challenges on a daily basis, while continuously building your methodological knowledge and skills.
+You will be exposed to an enormous variety of topics across many different industries such as, a world-leading bank figuring out how to best do its customer care across all of its channels, a railway determining optimal crew deployment, or a medical care provider understanding the main drivers for delays in surgery scheduling.
+In this role, you will be the point person in data architecture and management for our cloud platform and other high-tech initiatives.
+
+Skills
+
+Advanced knowledge of data management tools including SQL/DBMS, MongoDB, Hadoop and/or other big data technologies.
+Advanced programming skills in Java, Python, R, C++, C#, etc.
+ Knowledge of statistical and data mining techniques (regression, decision trees, clustering, neural networks, etc.).
+Experience with data visualization tool is plusExposure to online, mobile, and social data is a plus. Intellectual curiosity, along with excellent problem-solving and quantitative skills, including the ability to disaggregate issues, identify root causes and recommend solutions.
+Ability to independently own and drive model development, balancing demands and deadlinesStrong people skills, team-orientation, and a professional attitude.
+Our Advanced Analytics teams bring the latest analytical techniques plus a deep understanding of industry dynamics and corporate functions to help clients create the most value from data.
+
+42
+Key Responsibilities
+
+Data Engineering & Architecture
+ Design, build, and maintain scalable data pipelines and ETL/ELT processes
+ Develop and optimize data models in PostgreSQL and cloud-native architectures
+Work within AWS ecosystem (e.g., S3, Lambda, RDS, Glue, Redshift, etc.) to support data workflows
+Ensure efficient ingestion and processing of large-scale datasets
+Business & Partner Integration
+Collaborate directly with business stakeholders and external partners to gather requirements and deliver reporting solutions
+Translate ambiguous business needs into structured data models and dashboards
+Integrate with third-party APIs and other external data sources
+Data Quality & Governance
+Implement robust data validation, monitoring, and QA processes
+Ensure consistency, accuracy, and reliability of data across the platform
+Troubleshoot and resolve data discrepancies proactively
+Reporting & Analytics Enablement
+Build datasets and pipelines that power dashboards and reporting tools
+Support internal teams with ad hoc analysis and data requests
+Partner with product and engineering teams to embed data into the SaaS product experience
+
+Required Qualifications
+3–6+ years of experience in Data Engineering or related role
+Strong proficiency in Python for data processing and scripting
+Advanced experience with PostgreSQL (query optimization, schema design)
+Hands-on experience with AWS data architecture (S3, RDS, Lambda, Glue, Redshift, etc.)
+Experience integrating with external APIs
+Solid understanding of ETL/ELT pipelines, data modeling, and warehousing concepts
+Experience working cross-functionally with business stakeholders
+Preferred Qualifications
+Experience in AdTech, eCommerce, or SaaS platforms
+Familiarity with BI tools (e.g., Looker, Tableau, Power BI)
+Experience with workflow orchestration tools (e.g., Airflow)
+Understanding of data governance and compliance best practices
+Exposure to real-time or streaming data pipelines
+
+Skills:- Data engineering, Python, AWS Lambda, Amazon Web Services (AWS), ETL and Amazon S3
+
+43
+Must have
+
+Bachelor or master's degree in Business science, Computer Science, Data Science or a related field
+Must have 4+ years of experience in Data engineering
+Strong Python skills or similar coding experience
+SQL skills (both standard SQL as BigQuery SQL will be used)
+Experience working on unstructured and semi-structured data
+Extensive experience with the general principles of data bases, data engineering, data modeling, data transformation and data pipelining.
+Strong analytical mind and you get energized by resolving complex data problems
+Strong skills in data profiling and source-to-target mapping are critical.
+A good eye for detail and a commitment to deliver high data quality and accuracy
+You believe that documentation is as important as code
+Fluent communication (speaking and writing) in English.
+Creative and enterprising personality who is not afraid to try out new ideas.
+Data Quality and Validation
+Willingness to travel a few weeks per year.
+
+Nice to have
+
+AI Integration/Prompt engineering knowledge in Data engineering
+Knowledge about machines and automotives and related Technical data
+Affinity with the Equipment parts and service industry 
+Basic knowledge of Google Cloud or other cloud solutions
+MS SQL Server knowledge
+Familiar with project development methodologies such as Scrum (Agile).
+Knowledge of UML, BPMN, ArchiMate, ..
+
+44
+Bachelor's / Master's degree in computer science engineering/technology
+At least 2-4 years within relevant domain of Data Engineering across industries and work experience providing analytics solutions in a commercial setting.
+Consulting experience will be considered a plus.
+Proficient understanding of distributed computing principles including management of Spark clusters, with all included services - various implementations of Spark preferred.
+Basic hands-on experience with Data engineering tasks like productizing data pipelines, building CI/CD pipeline, code orchestration using tools like Airflow, DevOps etc.Good to have:-
+Software engineering concepts and best practices, like API design and development, testing frameworks, packaging etc.
+Experience with NoSQL databases, such as HBase, Cassandra, MongoDB
+Knowledge on web development technologies.
+Understanding of different stages of machine learning system design and development
+
+45
+Key Responsibilities:
+
+Data Pipeline Development: Design, build, and maintain efficient and scalable data pipelines to process structured and unstructured data.
+AWS Cloud Services: Utilize AWS services such as S3, Lambda, CloudWatch, Kinesis, EMR, RDS and EC2 to store, process, and analyze large datasets.
+Data Integration: Collaborate with internal teams to integrate and consolidate data from various sources into a centralized data warehouse or data lake. This includes integrating third-party data sources via API, webhooks and automating the process of pushing data into your systems
+ETL Processes: Develop ETL (Extract, Transform, Load) processes for data integration and transformation, leveraging AWS tools like AWS Glue or custom Python/Scala scripts.
+Data Warehousing: Implement and manage data warehousing solutions, with experience in AWS Redshift or other cloud-based databases.
+Automation & Optimization: Automate data processing tasks and optimize the performance of data workflows.
+Collaboration: Work closely with data analysts and stakeholders to ensure that data solutions meet business requirements.
+Monitoring & Maintenance: Monitor data pipelines and ensure data availability, quality, and performance. Troubleshoot issues as needed.
+Documentation: Document data engineering processes, systems, pipelines, and workflows. Ensure all code, processes, and procedures are clearly explained and accessible for future reference or team members.
+Best Practices: Maintain high standards for code quality and documentation to ensure ease of collaboration, support, and long-term maintainability of data systems.
+
+
+Qualifications and Skills:
+
+Education: Bachelor’s degree in Computer Science, Engineering, Mathematics, or a related field (or equivalent work experience).
+AWS Certifications (e.g. AWS Certified Data Engineer)
+Experience: 4+ years of experience in a data engineering role with a focus on AWS cloud services, infrastructure management, and data warehousing solutions
+Experience in integrating third-party systems and services via webhooks for data ingestion.
+Experience in developing ETL processes and working with large-scale datasets.
+Strong experience with SQL and database technologies, particularly in relational databases.
+2+ years of experience in handling Postgres Database.
+Experience with Python, PySpark, Scala, or other programming languages for data engineering tasks.
+Proven ability to write clear, comprehensive documentation for complex data engineering systems and workflows.
+Version Control: Knowledge of Git or other version control systems
+Problem-Solving: Strong analytical and problem-solving skills.
+Documentation Tools: Familiarity with documentation tools like Confluence, Markdown, or Jupyter Notebooks for writing clear, organized technical documentation.
+Excellent communication skills to collaborate with cross-functional teams.
+
+46
+Responsibilities:
+
+Operate end-to-end in the design, development, and implementation of full-stack data solutions, ensuring optimal performance, scalability, data quality, and security across the data lifecycle.
+Collaborate closely within small, co-located squads (4-7 person teams), fostering high communication and low coordination overhead, to translate complex business requirements into technical specifications for data engineering solutions.
+Develop, maintain, and optimize data ingestion, processing, and transformation pipelines using Python and PySpark for large-scale datasets.
+Implement data storage solutions using big data technologies such as Hive, distributed file systems (e.g., HDFS, S3), and potentially NoSQL databases.
+Design and implement data models and schemas optimized for analytics and reporting, ensuring data integrity and accessibility.
+Work with data consumers (e.g., analysts, data scientists) to understand their needs and provide efficient access to processed data, potentially involving reporting tools like Tableau.
+Implement and manage real-time data streaming and event-driven architectures using technologies like Apache Kafka.
+Champion best practices in data engineering and software development, including rigorous code reviews, implementing comprehensive testing, and supporting continuous integration and continuous deployment (CI/CD) pipelines.
+Demonstrate high autonomy and agency in driving data projects forward, making informed technical decisions, and proactively identifying areas for data quality and efficiency improvements.
+Proactively leverage and contribute to the development of AI-powered development tools, including internal Citi AI tools like Copilot, Claude Code, Codex, and Antigravity, to significantly enhance productivity, code quality, and accelerate development cycles.
+Participate in technical discussions and contribute to the evolution of our big data technology stack, always seeking innovative approaches to data challenges.
+Troubleshoot and resolve complex technical issues within data pipelines and big data environments, demonstrating strong analytical and problem-solving skills.
+
+Required Skills & Experience:
+
+Experience: 4-5 years of hands-on experience as a Data Engineer, with a strong focus on building end-to-end data solutions and big data technologies.
+Programming Languages:
+Expert proficiency in Python, with proven experience in developing scalable data processing applications.
+Big Data Frameworks/Technologies:
+Strong understanding and hands-on experience with Apache Spark, particularly PySpark, for large-scale data processing.
+Solid experience with Hive for data warehousing and querying large datasets.
+Familiarity with distributed computing fundamentals and components like HDFS.
+Data Storage & Management:
+Proficiency in SQL and experience with data warehousing concepts.
+Experience with data storage formats (e.g., Parquet, ORC, Avro) and cloud-based data lake solutions (e.g., S3).
+Messaging & Event Streaming:
+Experience with Apache Kafka for building real-time data pipelines and event-driven architectures.
+Reporting & Visualization (Nice to Have):
+Knowledge of data visualization tools like Tableau is beneficial but not mandatory.
+AI-Powered Development & Productivity:
+Proven effectiveness with AI coding tools (e.g., Claude Code, Codex, Antigravity) is expected; a strong willingness to adopt and maximize their usage is essential.
+An "AI-first thinker" mindset, demonstrating how to leverage and integrate AI tools into the development workflow for continuous improvement.
+Domain Understanding:
+Strong ability to articulate the functional domain being worked in, understanding the business context, and explaining the "why" behind the technical data solutions.
+Other Essential Skills:
+Strong understanding of data structures, algorithms, and performance optimization techniques for large-scale data processing.
+Experience with RESTful API design and development for data ingestion or exposure points.
+Familiarity with containerization technologies (e.g., Docker, Kubernetes) for deploying data applications is a plus.
+Expert proficiency with version control systems, especially Git.
+Exceptional problem-solving, analytical, and debugging skills in complex, distributed data environments.
+Superior communication and interpersonal skills, with the ability to work effectively and autonomously within small, high-performing teams, and to collaborate with various stakeholders.
+Demonstrated high autonomy and agency in tackling complex challenges and delivering impactful data solutions.
+
+47
+Responsibilities
+Data & AI Platform Engineering (Databricks-Centric):
+Build and scale Databricks AI/BI solutions end to end, combing governed semantic models, SQL, and performance optimized query layers.
+Develop and operationalize Databricks Genie experiences by curating datasets, metadata, and prompts for natural language, self-service analytics.
+Design and deliver Databricks dashboards and visual products that translate data into clear actionable insights.
+Design, implement, and optimize end-to-end data pipelines on Databricks, following the Medallion Architecture principles.
+Build robust and scalable ETL/ELT pipelines using Apache Spark and Delta Lake to transform raw (bronze) data into trusted curated (silver) and analytics-ready (gold) data layers.
+Operationalize Databricks Workflows for orchestration, dependency management, and pipeline automation.
+Apply schema evolution and data versioning to support agile data development.
+Platform Integration & Data Ingestion:
+Connect and ingest data from enterprise systems such as PeopleSoft, D2L, and Salesforce using APIs, JDBC, or other integration frameworks.
+Implement connectors and ingestion frameworks that accommodate structured, semi-structured, and unstructured data.
+Design standardized data ingestion processes with automated error handling, retries, and alerting.
+Data Quality, Monitoring, and Governance:
+Develop data quality checks, validation rules, and anomaly detection mechanisms to ensure data integrity across all layers.
+Integrate monitoring and observability tools (e.g., Databricks metrics, Grafana) to track ETL performance, latency, and failures.
+Implement Unity Catalog or equivalent tools for centralized metadata management, data lineage, and governance policy enforcement.
+Security, Privacy, and Compliance:
+Enforce data security best practices including row-level security, encryption at rest/in transit, and fine-grained access control via Unity Catalog.
+Design and implement data masking, tokenization, and anonymization for compliance with privacy regulations (e.g., GDPR, FERPA).
+Work with security teams to audit and certify compliance controls.
+AI/ML-Ready Data Foundation:
+Enable data scientists by delivering high-quality, feature-rich data sets for model training and inference.
+Support AIOps/MLOps lifecycle workflows using MLflow for experiment tracking, model registry, and deployment within Databricks.
+Collaborate with AI/ML teams to create reusable feature stores and training pipelines.
+Cloud Data Architecture and Storage:
+Architect and manage data lakes on Azure Data Lake Storage (ADLS) or Amazon S3, and design ingestion pipelines to feed the bronze layer.
+Build data marts and warehousing solutions using platforms like Databricks.
+Optimize data storage and access patterns for performance and cost-efficiency.
+Documentation & Enablement:
+Maintain technical documentation, architecture diagrams, data dictionaries, and runbooks for all pipelines and components.
+Provide training and enablement sessions to internal stakeholders on the Databricks platform, Medallion Architecture, and data governance practices.
+Conduct code reviews and promote reusable patterns and frameworks across teams.
+Reporting and Accountability:
+Submit a weekly schedule of hours worked and progress reports outlining completed tasks, upcoming plans, and blockers.
+Track deliverables against roadmap milestones and communicate risks or dependencies.
+Required Qualifications
+Hands-on experience with Databricks (Delta Lake, Apache Spark) and building AI/BI solutions, including dashboards, semantic models, and Genie based natural language analytics.
+Deep understanding of ELT pipeline development, orchestration, and monitoring in cloud-native environments.
+Experience implementing Medallion Architecture (Bronze/Silver/Gold) and working with data versioning and schema enforcement in enterprise grade environments.
+Strong proficiency in SQL, Python, or Scala for data transformations and workflow logic.
+Proven experience integrating enterprise platforms (e.g., PeopleSoft, Salesforce, D2L) into centralized data platforms.
+Familiarity with data governance, lineage tracking, and metadata management tools.
+
+Preferred Qualifications
+Experience with Databricks Unity Catalog for metadata management and access control.
+Experience deploying ML models at scale using MLFlow or similar MLOps tools.
+Familiarity with cloud platforms like Azure or AWS, including storage, security, and networking aspects.
+Knowledge of data warehouse design and star/snowflake schema modeling.
+
+48
+Skills Required:
+
+Strong experience in Python and SQL
+Hands-on experience with ETL/ELT processes and data pipelines
+Experience with cloud platforms like AWS / GCP / Azure
+Knowledge of data warehousing concepts (Snowflake, BigQuery, Redshift, etc.)
+Familiarity with tools like dbt, Airflow, or similar
+Good English communication skills
+Problem-solving mindset and ability to work in a team
+Please share an interesting list of candidates.
+
+
+Good to Have:
+
+Experience in data modeling and performance optimization
+Exposure to real-time data processing or streaming tools
+Understanding of data governance and data quality practices
+
+49
+What You'll Do
+
+Develop and optimize Python-based data processing and transformation workflows 
+Write, tune, and maintain complex SQL queries for data extraction, transformation, and validation 
+Ensure data quality, consistency, and reliability across ETL processes 
+Monitor and improve performance of data pipelines and workflows 
+Take end-to-end ownership of assigned tasks and ensure timely delivery 
+Identify risks, bottlenecks, and improvement opportunities proactively 
+Collaborate with cross-functional teams including analytics, product, and engineering 
+Follow best practices in coding, testing, documentation, and deployment 
+Support continuous improvement in data engineering processes and standards
+
+Expertise You'll Bring
+
+5+ years of hands-on experience in ETL or Data Engineering roles
+Strong proficiency in Python for data processing and transformation
+Excellent SQL skills including complex joins, query optimization, and performance tuning
+Experience working in Agile or iterative delivery environments
+Strong understanding of data quality, validation, and pipeline reliability concepts
+High level of ownership, accountability, and commitment to deliverables
+Strong analytical and problem-solving skills
+Ability to work effectively in fast-paced, collaborative environments
+Good communication and coordination skills with cross-functional teams
+
+51
+What You'll Do
+
+Build robust, fault-tolerant pipelines that ingest contributor outputs at scale and deliver clean, validated datasets to ML engineering teams
+Develop and maintain Airflow DAGs, Flink streaming jobs, and Spark batch pipelines supporting annotation workflows, RLHF data processing, and SFT dataset preparation
+Build data quality frameworks including schema validation, statistical checks, and anomaly detection, ensuring every dataset meets Deccan's standard before it reaches a client
+Own the full data lifecycle: ingestion, versioning, transformation, quality gating, and delivery to downstream consumers
+Work closely with ML engineers, QA teams, and PMs to translate annotation requirements into reliable pipeline logic
+Maintain data infrastructure on AWS or GCP covering storage, orchestration, access controls, and monitoring
+Contribute to Helix, our real-time evaluation platform, building streaming pipelines that capture production traces and trigger quality alerts
+Handle multi-modal data types: text, audio, video, images, code, and documents across concurrent projects
+
+
+What We're Looking For
+
+Non-negotiable:
+
+Strong hands-on experience with pipeline orchestration using Airflow, Prefect, or similar
+Proficiency in Apache Spark or Flink for batch and streaming processing at scale
+Solid Python and SQL, production-grade code, not just scripts
+AWS or GCP experience covering S3/GCS, Lambda, IAM, and data lake patterns
+Genuine data quality mindset; you have built validation frameworks and cared about what goes downstream
+
+
+Strong differentiators:
+
+Apache Kafka or event-streaming experience
+dbt for data transformation and testing
+Exposure to annotation platforms or AI training data pipelines
+Understanding of RLHF or SFT data structures
+Multi-modal data pipeline experience
+Docker and basic Kubernetes comfort
+
+
+Who you are:
+
+You own problems end-to-end
+You care about quality as a philosophy, not a checklist
+You communicate clearly across functions; ML engineers, QA leads, and PMs all need to understand what your pipelines do and why
+You are comfortable with ambiguity; client projects evolve and workflows change
+You have 2 or more years of meaningful tenure at at least one organisation
+
+52
+Key Responsibilities
+
+ Contribute to the development and enhancement of enterprise data products and data platforms supporting analytics and data science use cases
+ Design, build, and maintain scalable data pipelines for batch, streaming, and API-based data ingestion across hybrid (private/public cloud) environments
+ Support machine learning and AI initiatives by preparing, transforming, and validating datasets used in predictive models
+ Collaborate with Data Scientists and senior engineers to ensure high-quality data inputs for algorithms and analytical models
+ Transform structured and unstructured data into usable formats (e.g., text processing, metadata tagging, basic feature engineering)
+ Assist in integrating new data sources and improving data availability for analytics and product use cases
+ Implement and monitor data quality checks, data lineage, and governance standards to ensure data reliability and compliance
+ Troubleshoot data issues in pipelines and production systems, partnering with upstream data providers and engineering teams to resolve root causes
+ Optimize data processing jobs and queries for performance and cost efficiency
+ Participate in the development and maintenance of data infrastructure supporting enterprise-scale analytics
+ Support deployment, testing, and monitoring of data pipelines in cloud environments
+ Work collaboratively in Agile teams to deliver incremental, production-ready solutions
+ Stay current with evolving data engineering tools, frameworks, and cloud technologies
+
+
+
+
+Ideal Candidate Qualifications - Core Qualifications
+
+ Bachelor’s degree in Computer Science, Data Engineering, Information Systems, or a related field (or equivalent experience)
+ 2–5 years of hands-on experience in data engineering, data processing, or related roles
+ Experience building and maintaining data pipelines and ETL/ELT workflows in a distributed data environment
+ Proficiency in SQL and at least one programming language (Python, Scala, or Java)
+ Experience working with big data technologies such as Spark, Hadoop, or Kafka
+ Familiarity with data modeling concepts and data warehouse architecture
+ Experience debugging data issues and optimizing SQL queries and pipeline performance
+ Exposure to CI/CD practices for data pipelines
+ Understanding of data governance concepts such as data quality, lineage, and classification
+ Experience working in Agile development environments
+ Strong analytical and problem-solving skills with attention to detail
+ Good communication and collaboration skills
+
+
+Preferred / Nice-to-Have Skills
+
+ Experience with cloud platforms such as Azure, AWS, or GCP
+ Exposure to Databricks and cloud-native data processing frameworks
+ Familiarity with streaming and workflow orchestration tools (e.g., Kafka, Airflow, NiFi)
+ Experience supporting machine learning workflows or feature engineering pipelines
+ Experience with dashboarding/visualization tools (e.g., Power BI)
+ Prior experience in financial services or payments industry
+
+53
+Main Responsibilities
+
+Create and manage robust data ingestion pipelines leveraging Databricks, Airflow, Kafka, and Terraform.
+Ensure high performance, reliability, and efficiency by optimizing large-scale data pipelines.
+Develop data processing workflows using Databricks, Delta Lake, and Spark technologies.
+Maintain and improve the Data Lakehouse, utilizing Unity Catalog for efficient data management and discovery.
+Construct automation, frameworks, and enhanced tools to streamline data engineering workflows.
+Collaborate across teams to facilitate smooth data flow and integration.
+Enforce best practices in observability, data governance, security, and regulatory compliance
+ 
+Qualifications
+Minimum 7 years as a Data Engineer or similar role.
+Hands-on experience with Databricks, Delta Lake, Spark, and Scala.
+Proven ability to design, build, and operate Data Lakes or Data Warehouses.
+Proficiency with Data Orchestration tools (Airflow, Dagster, Prefect).
+Familiarity with Change Data Capture tools (Canal, Debezium, Maxwell).
+Strong command of at least one primary language (Scala, Python, etc.) and SQL.
+Experience with data catalog and metadata management (Unity Catalog, Lakeformation).
+Experience in Infrastructure as Code (IaC) using Terraform.
+Excellent problem-solving and debugging abilities for complex data challenges.
+Strong communication and collaboration skills.
+Capability to make informed decisions, learn quickly, and consider complex technical contexts.
+Leverage AI/LLM-based tools in daily workflows (e.g., code development, reviews, testing, debugging, documentation), while ensuring human oversight, judgment, and accountability drive the final product.
+
+54
+Job Responsibilities
+
+Design and build scalable ETL/ELT pipelines using Python, SQL, Airflow, DBT, and Spark.
+Develop data platforms on AWS (S3, Glue, EMR, Lambda, SQS, EventBridge).
+Build and optimize RAG pipelines (embeddings, vector DBs like FAISS/Pinecone).
+Enable LLM-based and agentic workflows (LangChain, CrewAI, AutoGen).
+Implement event-driven and real-time data pipelines.
+Design data lake/lakehouse architectures (Iceberg/Delta Lake).
+Ensure data quality, lineage, and observability (OpenMetadata or similar).
+Support ML pipelines, feature engineering, and model retraining workflows.
+Implement CI/CD and containerized deployments (Docker).
+Optimize and productionize existing data workflows.
+
+
+Job Requirements
+4–9 years of experience in Data Engineering / AI Data Engineering
+Strong Python (Pandas, NumPy) and advanced SQL
+Hands-on with Airflow, DBT, Spark (EMR/Glue)
+Experience with AWS data stack (S3, Glue, Lambda, EMR, etc.)
+Understanding of LLMs, embeddings, and RAG architectures
+Experience with vector databases (FAISS, Pinecone, etc.)
+Knowledge of data lakes/lakehouse (Iceberg/Delta)
+Experience with relational/analytical DBs (Snowflake, Oracle, SQL Server)
+Familiarity with CI/CD, Docker, Infrastructure-as-Code, and DevOps practices and automation tools.
+
+Preferred Skills
+Experience with Trino/Presto
+Exposure to OpenMetadata or data governance tools
+AWS certifications
+Experience in real-time/streaming pipelines
+Exposure to product engineering environments
+
+55
+Responsibilities
+
+Utilize skills in development areas including data warehousing, business intelligence, and databases (Snowflake, ANSI SQL, SQL Server, T-SQL);
+Support programming/software development using Extract, Transform, and Load (ETL) and Extract, Load and Transform (ELT) tools, (dbt, Azure Data Factory, SSIS);
+Design, develop, enhance and support business intelligence systems primarily using Microsoft Power BI;
+Collect, analyze and document user requirements;
+Participate in software validation process through development, review, and/or execution of test plan/cases/scripts;
+Create software applications by following software development lifecycle process, which includes requirements gathering, design, development, testing, release, and maintenance;
+Communicate with team members regarding projects, development, tools, and procedures; and
+Provide end-user support including setup, installation, and maintenance for applications
+
+Qualifications
+
+Bachelor's Degree in Computer Science, Data Science, or a related field;
+3+ years of experience in Data Engineering;
+Knowledge of developing dimensional data models and awareness of the advantages and limitations of Star Schema and Snowflake schema designs;
+Solid ETL development, reporting knowledge based off intricate understanding of business process and measures;
+Knowledge of Snowflake cloud data warehouse, Fivetran data integration and dbt transformations is preferred;
+Knowledge of Python is preferred;
+Knowledge of REST API;
+Basic knowledge of SQL Server databases is required;
+Knowledge of C#, Azure development is a bonus; and
+Excellent analytical, written and oral communication skills.
+
+56
+Responsibilities:
+
+Design, develop, and maintain scalable ETL/ELT pipelines using PySpark and AWS Glue.
+Build and optimize data models in Snowflake to support reporting, analytics, and machine learning workloads.
+Automate data ingestion from various sources including APIs, databases, and third-party platforms.
+Esure high data quality and implement data validation and monitoring processes.
+Collaborate with data analysts, data scientists, and other engineers to understand data requirements and deliver high-quality solutions.
+Work with large datasets in structured and semi-structured formats (JSON, Parquet, Avro, etc.).
+Participate in code reviews, performance tuning, and debugging of data workflows.
+Implement security and compliance measures across data pipelines and storage.
+
+
+Required Skills:
+
+5+ years of experience as a Data Engineer or similar role.
+Proficiency in Python for data manipulation and scripting.
+Experience with PySpark for large-scale data processing.
+Strong expertise in Snowflake – data modeling, performance tuning, and SnowSQL.
+Experience with AWS Glue, including Glue Jobs, Crawlers, and Data Catalog integration.
+Experience with other AWS services like S3, Lambda, Athena, CloudWatch, etc.
+Familiarity with CI/CD pipelines and version control tools (e.g., Git).
+Understanding of data warehousing concepts, dimensional modeling, and ETL best practices.
+Problem-solving skills and attention to detail.
+
+57
+n this role, you will play a key part in the following activities:
+
+Designing and implementing modern data architectures, including Data Platforms, Data Mesh, Lambda/Kappa architectures, and scalable data ecosystems supporting analytics and AI use cases
+Modeling, analyzing, and developing Big Data solutions
+Implementing data integration, transformation, data quality, and data pipeline processes
+Working with structured, semi-structured, and time-series data from industrial environments
+Applying best practices in Data Governance, data security, scalability, and performance optimization
+Supporting the technical definition of data solutions across both cloud and on-premises infrastructures
+
+Your Profile
+
+Bachelor’s or Master’s degree in Computer Science, Computer Engineering, Data Science, Artificial Intelligence, Mathematics, Statistics, Physics, Automation Engineering, or another technical/scientific discipline
+Minimum 3 years of professional experience in Data Engineering, Big Data Engineering, or similar roles
+Experience in data modeling on modern data architectures, spanning relational databases such as PostgreSQL, NoSQL systems, time-series databases such as TimescaleDB, and Big Data technologies built on open-source ecosystems
+Knowledge of Big Data frameworks and technologies such as Apache Spark, Hadoop, and Kafka
+Experience in designing Big Data architectures and modern Data Warehouses
+Familiarity with DevOps processes, CI/CD principles, and Data Virtualization concepts
+Experience with cloud environments and/or virtualized infrastructures is considered a plus
+Ability to work in distributed architectures, including solutions deployed on VM-based environments
+Fluent English, both written and spoken
+
+58
+What you’ll do
+
+ With moderate supervision, manage project's progress, metadata collection, development and management. 
+ Perform investigations on internal / external stakeholder queries with high level direction from the Team Leader 
+ Analyze problems, identify root cause, formulate findings and observations of results, suggest resolutions and communicate to internal / external stakeholders with moderate guidance from the Team Leader. 
+ Maintain current knowledge of industry regulatory requirements such as reporting mandates, concepts and procedures, compliance requirements, and regulatory framework and structure. Be able to support internal/external queries on data standards. 
+ Enter/maintain information in documentation repository. 
+ Follow established security protocols, identify and report potential vulnerabilities. 
+ Perform intermediate level data quality checks, following established procedures. 
+
+What Experience You Need
+
+ BS degree in a STEM major or equivalent discipline; Master’s Degree strongly preferred 
+ 2+ years of experience as a data engineer or related role 
+ Cloud certification strongly preferred 
+ Intermediate skills using programming languages - Python, SQL (Big Query) or scripting languages 
+ Basic understanding and experience with Google Cloud Platforms and an overall understanding of cloud computing concepts 
+ Experience building and maintaining simple data pipelines, following guidelines, transforming and entering data into a data pipeline in order for the content to be digested and usable for future projects 
+ Experience supporting the design and implementation of basic data models 
+ Demonstrates proficient Git usage and contributes to team repositories 
+
+What could set you apart
+
+ Master's Degree 
+ Experience with GCP (Cloud certification strongly preferred) 
+ Experience with big data tools: Hadoop, Spark, Kafka, etc. 
+ Experience with relational SQL and NoSQL databases, including Postgres and Cassandra. 
+ Experience with data pipeline and workflow management tools: Airflow, GCP dataflow etc. 
+ Experience with AI or Machine Learning 
+ Experience with Data Visualisation Tools such as Tableau or Looker 
+ Experience with object-oriented/object function scripting languages: Python, Java, C++, Scala, etc.
+
+59
+Key Responsibilities
+
+Design, build, and maintain AI and analytics solutions on Databricks, including its native AI/ML capabilities.
+Develop AI agents and agentic workflows to automate analysis, reporting, and decision-support tasks.
+Build and curate AI-driven BI insights using Databricks Genie (Workspace) for natural-language analytics and integrate outputs with Power BI dashboards.
+Translate NBFC business problems (loan origination, credit assessment, delinquency/collections, portfolio monitoring, KYC/AML, regulatory reporting) into AI/BI solutions.
+Implement and work with the Model Context Protocol (MCP) and related tooling to connect LLMs/agents to internal data sources and enterprise tools.
+Collaborate with business, risk, and data teams to identify high-value AI use cases and deliver measurable outcomes.
+Ensure solutions adhere to data governance, security, and applicable regulatory requirements (RBI guidelines, data privacy).
+
+
+Required Skills & Experience
+
+4-6 years of relevant experience in AI/ML, data engineering, or BI/analytics.
+Hands-on experience with Databricks and its AI use cases (Lakehouse, notebooks, ML workflows; familiarity with Mosaic AI / Databricks AI features is a plus).
+Practical knowledge of AI and AI agents — building, deploying, and orchestrating LLM-based and agentic solutions.
+Experience generating AI-driven BI insights, including Databricks Genie / Genie Workspace for natural-language querying and Power BI for visualization and reporting.
+Working knowledge of the Model Context Protocol (MCP) and associated tools for connecting AI agents to data and applications.
+Understanding of Indian NBFC / financial services use cases and the data involved (lending, credit bureau/CIBIL data, collections, regulatory reporting).
+Strong SQL and Python; solid grasp of data modeling and pipelines.
+
+60
+Responsibilities:
+Design, develop, and maintain scalable ETL/ELT pipelines using PySpark and AWS Glue.
+Build and optimize data models in Snowflake to support reporting, analytics, and machine learning workloads.
+Automate data ingestion from various sources including APIs, databases, and third-party platforms.
+Esure high data quality and implement data validation and monitoring processes.
+Collaborate with data analysts, data scientists, and other engineers to understand data requirements and deliver high-quality solutions.
+Work with large datasets in structured and semi-structured formats (JSON, Parquet, Avro, etc.).
+Participate in code reviews, performance tuning, and debugging of data workflows.
+Implement security and compliance measures across data pipelines and storage.
+
+Required Skills:
+5+ years of experience as a Data Engineer or similar role.
+Proficiency in Python for data manipulation and scripting.
+Experience with PySpark for large-scale data processing.
+Strong expertise in Snowflake – data modeling, performance tuning, and SnowSQL.
+Experience with AWS Glue, including Glue Jobs, Crawlers, and Data Catalog integration.
+Experience with other AWS services like S3, Lambda, Athena, CloudWatch, etc.
+Familiarity with CI/CD pipelines and version control tools (e.g., Git).
+Understanding of data warehousing concepts, dimensional modeling, and ETL best practices.
+Problem-solving skills and attention to detail.
+
 
